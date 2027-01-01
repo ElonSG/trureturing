@@ -1,0 +1,3 @@
+vertices=13, edges=25, connected, triangle=(4,7,10), proper 3-coloring
+all 108 part-color rainbow committees are irredundant
+9 same-part obstructions, six cross-part color inequalities

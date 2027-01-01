@@ -1,0 +1,17 @@
+probe_started_utc=2027-01-01T14:55:44Z
+proof_collected_utc=2027-01-01T15:01:16Z
+wall_time_seconds=332; stopping_reason=literal refutation verified
+scratch_used_kib=520; parallel_lean_jobs=1
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+56a005855ea17e0b0958f73ec801ae140b0a1679
+strict_compile_exit=0
+'KalarkopIRC.graph_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KalarkopIRC.chromatic_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KalarkopIRC.four_is_irc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KalarkopIRC.at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KalarkopIRC.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker_exit=0
+independent_replay_exit=0
+vertices=13, edges=25, connected, triangle=(4,7,10), proper 3-coloring
+all 108 part-color rainbow committees are irredundant
+9 same-part obstructions, six cross-part color inequalities
