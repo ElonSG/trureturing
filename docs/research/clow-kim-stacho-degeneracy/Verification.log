@@ -1,0 +1,6 @@
+Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+'ClowDegeneracy.witness_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClowDegeneracy.witness_no_large_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClowDegeneracy.witness_not_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClowDegeneracy.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Both strict compilation commands and both independent kernel replay commands exited 0.
