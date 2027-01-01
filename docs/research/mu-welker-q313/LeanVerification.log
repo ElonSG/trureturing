@@ -1,0 +1,59 @@
+Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+./RationalDyckFTriangle.lean: OK
+./RationalDyckHTriangle.lean: OK
+./RationalDyckIntervals.lean: OK
+./RationalDyckMaxExtension.lean: OK
+./RationalDyckRestriction.lean: OK
+./RationalDyckStatistics.lean: OK
+./RationalDyckWordBridge.lean: OK
+Q313Avoidance.lean: OK
+Q313Cancellation.lean: OK
+Q313Completion.lean: OK
+Q313Corollary.lean: OK
+Q313Successive.lean: OK
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RationalDyckStatistics.shortRise_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckStatistics.shortFall_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckStatistics.earlier_valley_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalDyckStatistics lean_exit=0
+'RationalDyckMaxExtension.maximum_valley_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckMaxExtension.all_faces_extension_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckMaxExtension.maximal_face_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalDyckMaxExtension lean_exit=0
+'RationalDyckWordBridge.steps_legal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckWordBridge.rawValleys_steps' depends on axioms: [propext, Quot.sound]
+'RationalDyckWordBridge.source_words_have_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckWordBridge.source_maximum_extension_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckWordBridge.raw_valley_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalDyckWordBridge lean_exit=0
+'RationalDyckFTriangle.fTriangle_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckFTriangle.mu_eq_sum_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalDyckFTriangle lean_exit=0
+'RationalDyckRestriction.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckRestriction.restriction_iff_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckRestriction.source_shelling' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalDyckRestriction lean_exit=0
+'RationalDyckIntervals.subface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckIntervals.earliest_iff_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckIntervals.row_of_earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalDyckIntervals lean_exit=0
+'RationalDyckHTriangle.fRow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalDyckHTriangle.hTriangle_eq_card_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalDyckHTriangle lean_exit=0
+'Q313Avoidance.avoids_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q313Avoidance lean_exit=0
+'Q313Successive.restriction_eq_nonsuccessive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q313Successive.restriction_card_add_suc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q313Successive lean_exit=0
+'Q313Cancellation.card_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q313Cancellation.signed_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q313Cancellation.weighted_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q313Cancellation lean_exit=0
+'Q313Completion.complete_is_earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q313Completion.unique_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q313Completion lean_exit=0
+'Q313Corollary.row_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q313Corollary.corollary_3_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q313Corollary lean_exit=0
+Q313Completion leanchecker_exit=0
+Q313Corollary leanchecker_exit=0

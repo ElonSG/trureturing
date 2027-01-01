@@ -1,0 +1,11 @@
+n=1 paths=1 inverse_pairs=1 paired_triples=0 survivors=1
+n=2 paths=2 inverse_pairs=2 paired_triples=2 survivors=1
+n=3 paths=5 inverse_pairs=5 paired_triples=8 survivors=2
+n=4 paths=14 inverse_pairs=14 paired_triples=30 survivors=5
+n=4 i=2 A=[0, 2, 3] B=[0, 2, 1]
+n=4 i=3 A=[1, 3, 3, 1] B=[1, 0, 0, 0]
+n=5 paths=42 inverse_pairs=42 paired_triples=114 survivors=13
+n=6 paths=132 inverse_pairs=132 paired_triples=440 survivors=35
+n=7 paths=429 inverse_pairs=429 paired_triples=1726 survivors=97
+n=8 paths=1430 inverse_pairs=1430 paired_triples=6876 survivors=275
+Stopped after the declared bound n=8. Elapsed: 4.634792ms
