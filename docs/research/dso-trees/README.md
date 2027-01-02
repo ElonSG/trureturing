@@ -63,3 +63,44 @@ The Codex graph contributor developed the switching argument,
 eigenvectors, modular tests and Ljunggren reduction. The coordinator
 checked the sources and replayed the files. Original contributions
 are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## All paths with at least one edge
+
+[AllPaths.lean](AllPaths.lean) proves that the diminished Sombor energy
+of the path on $n$ vertices is irrational for every $n\ge 2$. Paths on
+two and three vertices are stars. For $n\ge4$ multiply the matrix by
+$3\sqrt2$. The new edge weights are $\sqrt{10}$ at both ends and 3
+elsewhere. Write $s_i$ for its positive eigenvalues with multiplicity.
+The nonzero eigenvalues occur in opposite pairs. The path determinant
+recurrence gives a monic integer polynomial with roots $s_i^2$ and
+$\sum s_i^2=9n-7$. Rational energy would imply $\sum s_i=q\sqrt2$
+for some rational $q$.
+
+* Even $n$. The sum is an algebraic integer, forcing $q$ to be an
+  integer. Squaring the sum and subtracting $9n-7$ leaves an odd integer
+  which is twice an algebraic integer. This is impossible.
+* Odd $n=2m+1$. Every conjugation permutes the squared roots.
+  It preserves or negates the sum, so equality in the triangle
+  inequality forces one common sign for all positive roots. Their
+  product is rational or a rational multiple of $\sqrt2$. But the
+  maximum matching recurrence gives
+  $\prod_i s_i^2=20\cdot9^{m-2}(5m+4)$, with exactly one factor of 5.
+  Neither type of product can have this square.
+
+The path proof uses the star theorem for the two small cases. It has no
+Ljunggren hypothesis. The general question about trees remains open here.
+The spectral decomposition and path weights were developed in parallel
+with the recurrence, parity and conjugation arguments. The coordinator
+assembled and checked the full statement over the original matrix.
+
+For the path result alone use the same pinned environment as above.
+
+```sh
+set -eu
+mods="TreeObstruction PathSpectrum OddPathSpectrum Jacobi WeightedRoots MaxMatch MatchPolynomial PathWeights PathDecomposition TraceBand PathEnergy AllPaths"
+for mod in $mods
+do
+  lean --trust=0 -j2 -DwarningAsError=true -o "$mod.olean" "$mod.lean"
+done
+leanchecker -v $mods
+```
