@@ -104,3 +104,35 @@ do
 done
 leanchecker -v $mods
 ```
+
+## A restriction on the twin-free question
+
+[Task 5](https://github.com/PrincipiaMathOrg/math-solutions/blob/a1b33719539381f690f2658716ce496d796bd7c9/site-backup/mathdb-369710/mathdb-369710-solution.tex#L205-L207) asks for a connected simple graph of positive integral
+energy with all open neighbourhoods distinct. The theorem
+[SomborSemiregular.irrational_biregular](Biregular.lean) rules out every
+nonempty edge set having the same unordered endpoint degree pair $\{a,b\}$
+on every edge. Isolated vertices and the case $a=b$ are allowed. No
+hypothesis about twins is needed. Multiple degree pairs are still possible.
+
+Write $w=\sqrt{a^2+b^2}/(a+b)$. The matrix is $w$ times the adjacency
+matrix. The vector with entries $\sqrt{d_v}$ witnesses the adjacency
+eigenvalue $\sqrt{ab}$. Now $ab(a^2+b^2)$ cannot be a square. Dividing out
+the common divisor changes it by a fourth power, and in the coprime case
+$a,b,a^2+b^2$ are pairwise coprime. Three squares would produce a solution
+to $x^4+y^4=z^2$ with both summands positive, contradicting Fermat's
+descent theorem (Mathlib, `not_fermat_42`).
+
+Thus the positive weighted eigenvalue $w\sqrt{ab}$ is irrational with
+rational square. A conjugation reverses its sign and permutes the weighted
+spectrum up to a common sign, since $w^2$ is rational. Giving every term
+its original sign before conjugation makes the new sum strictly smaller
+than the energy. Rational energy would be fixed, a contradiction.
+
+The graph contributor developed the Lean argument using the earlier
+spectral obstruction. The coordinator checked the hypotheses, rebuilt
+the module and replayed it. With the same imports and environment, run
+
+```sh
+lean --trust=0 -j2 -DwarningAsError=true -o Biregular.olean Biregular.lean
+leanchecker -v Biregular
+```
